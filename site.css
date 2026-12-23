@@ -82,6 +82,17 @@ address {
 .name span { font-size: .86em; font-weight: normal; }
 .position { color: navy; }
 address p { margin: 1rem 0; }
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1rem;
+  align-items: center;
+}
+.portrait {
+  grid-area: 1 / 2 / 3 / 3;
+  width: 9.4rem;
+  height: auto;
+}
 main { padding: 1.75rem 15px .7rem; }
 section + section { margin-top: 1.35rem; }
 section p { margin: .85rem 0; }
@@ -113,4 +124,10 @@ details[open] summary::after { content: " [Hide abstract]"; }
   h2 { font-size: 1.25rem; padding: 4px .7em; }
   .papers { padding-left: 1.7rem; }
   .paper-info { margin-left: 0; }
+}
+@media (max-width: 560px) {
+  .profile { column-gap: .75rem; }
+  .profile .name span { white-space: nowrap; }
+  .portrait { grid-row: 1; width: clamp(5rem, 24vw, 6.75rem); }
+  .contact { grid-column: 1 / -1; }
 }
