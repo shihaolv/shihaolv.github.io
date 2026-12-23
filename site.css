@@ -82,7 +82,7 @@ address {
 address p { margin: 1rem 0; }
 .profile {
   display: grid;
-  grid-template-columns: min(30%, 18rem) minmax(0, 1fr);
+  grid-template-columns: min(25%, 15rem) minmax(0, 1fr);
   grid-template-rows: auto 1fr;
   gap: 1.25rem clamp(1.25rem, 3vw, 3rem);
   align-items: start;
