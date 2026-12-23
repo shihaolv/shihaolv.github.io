@@ -119,14 +119,18 @@ details[open] summary::after { content: " [Hide abstract]"; }
 @media (max-width: 640px) {
   .page { width: 100%; }
   h1 { font-size: 1.3rem; padding: 9px 6px; }
-  address { padding-bottom: 1rem; }
-  address p { margin: .8rem 0; }
   main { padding: 1.5rem .8rem 1rem; }
+  .profile { display: block; }
+  .portrait {
+    display: block;
+    width: clamp(6.5rem, 30vw, 8rem);
+    margin: 0 auto .875rem;
+  }
+  .profile address { text-align: center; padding-bottom: 1.25rem; }
+  .profile address p { margin: .8rem 0; text-wrap: balance; }
+  .profile section { margin-top: 1.25rem; line-height: 1.6; }
+  .profile h2 { width: 100%; text-align: center; }
   h2 { font-size: 1.25rem; padding: 4px .7em; }
   .papers { padding-left: 1.7rem; }
   .paper-info { margin-left: 0; }
-}
-@media (max-width: 560px) {
-  .profile { grid-template-columns: 26% minmax(0, 1fr); gap: 1rem .8rem; }
-  address a[href^="mailto:"] { display: inline-block; max-width: 100%; }
 }
