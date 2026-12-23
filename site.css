@@ -78,7 +78,6 @@ nav a[aria-current="page"] {
   text-decoration: underline;
   text-decoration-thickness: 2px;
 }
-h1 a, h1 a:visited, h1 a:hover { color: inherit; }
 article { margin: 1rem 0; }
 article + article { border-top: 1px solid #aaa; padding-top: 1rem; }
 h3 { margin: 0; font-size: 1rem; }
