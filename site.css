@@ -6,6 +6,13 @@
   font-display: swap;
   unicode-range: U+004C, U+0056;
 }
+@font-face {
+  font-family: "Noto Serif SC Name";
+  src: url("fonts/NotoSerifSC-Name.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+5415, U+4E16, U+8C6A;
+}
 * { box-sizing: border-box; }
 body {
   margin: 8px;
@@ -90,8 +97,13 @@ address {
   font-style: normal;
   line-height: 1.5;
 }
-.name { display: block; font-size: 1.5rem; color: navy; }
-.name span { font-size: .86em; font-weight: normal; white-space: nowrap; }
+.name { display: block; font-size: 1.5rem; font-weight: 600; color: navy; }
+.name span {
+  font-family: SimSun, "宋体", "Songti SC", STSong, "Noto Serif SC Name", serif;
+  font-size: .86em;
+  font-weight: normal;
+  white-space: nowrap;
+}
 .position { color: navy; }
 address p { margin: 1rem 0; }
 .profile {
